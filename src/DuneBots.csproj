@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>DuneBots</AssemblyName>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=.</PathMap>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <PropertyGroup><Game>D:\DuneMod\BepInEx</Game></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Game)\core\BepInEx.Core.dll" Private="false" />
+    <Reference Include="$(Game)\core\BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="$(Game)\core\0Harmony.dll" Private="false" />
+    <Reference Include="$(Game)\core\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(Game)\core\Il2CppInterop.Common.dll" Private="false" />
+    <Reference Include="$(Game)\interop\Il2Cppmscorlib.dll" Private="false" />
+    <Reference Include="$(Game)\interop\Il2CppSystem.dll" Private="false" />
+    <Reference Include="$(Game)\interop\worm-canis.dll" Private="false" />
+    <Reference Include="$(Game)\interop\Canis.dll" Private="false" />
+  </ItemGroup>
+</Project>
